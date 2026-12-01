@@ -1,0 +1,47 @@
+train 1228 / test 410 pages; SVM (RBF, unigrams) held-out accuracy = 0.898
+
+test page 0: true=atheism, predicted=atheism (p=0.93), 2562 unique words, local fidelity R2=0.36, g(x')=0.93, 39.2s
+    +0.012  religion
+    +0.012  scrolls
+    +0.012  isaiah
+    +0.011  50
+    +0.011  religious
+    +0.010  ahaz
+
+test page 1: true=christianity, predicted=atheism (p=0.87), 872 unique words, local fidelity R2=0.43, g(x')=0.86, 11.2s
+    +0.043  so
+    +0.040  want
+    +0.040  no
+    +0.039  like
+    +0.037  not
+    +0.036  think
+
+test page 2: true=atheism, predicted=atheism (p=1.00), 620 unique words, local fidelity R2=0.25, g(x')=1.00, 7.4s
+    +0.010  atheist
+    +0.010  atheists
+    +0.009  religion
+    +0.008  reason
+    +0.007  secular
+    +0.007  skeptics
+
+test page 3: true=christianity, predicted=christianity (p=0.99), 44 unique words, local fidelity R2=0.64, g(x')=1.00, 1.7s
+    +0.027  church
+    +0.016  christ
+    +0.013  faith
+    +0.012  god
+    +0.011  churches
+    +0.008  welcome
+
+stability of top-K words over 5 seeds (mean pairwise Jaccard), 10 test pages:
+    mean 0.58, min 0.12, max 0.89
+
+SP-LIME picked test pages [9, 29, 18, 12, 1]
+    page 9: atheist, science, atheists, religion, religious, no
+    page 29: church, ministry, god, christian, faith, us
+    page 18: no, donate, that, nation, because, get
+    page 12: atheist, secular, science, humanist, an, is
+    page 1: want, list, so, think, out, not
+
+real	10m12.797s
+user	10m7.261s
+sys	0m1.898s

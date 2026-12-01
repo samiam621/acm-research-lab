@@ -1,0 +1,31 @@
+books / sparse LR: test acc 0.580, gold features per instance mean 1.5, max 5
+    random  recall  21.3%  over 312 test instances  (0s)
+    greedy  recall  87.4%  over 312 test instances  (2s)
+    LIME    recall  93.9%  over 312 test instances  (43s)
+books / decision tree: test acc 0.680, gold features per instance mean 1.4, max 4
+    random  recall  21.3%  over 379 test instances  (0s)
+    greedy  recall  54.2%  over 379 test instances  (2s)
+    LIME    recall  88.4%  over 379 test instances  (58s)
+dvd / sparse LR: test acc 0.650, gold features per instance mean 2.8, max 9
+    random  recall  24.2%  over 369 test instances  (0s)
+    greedy  recall  74.0%  over 369 test instances  (2s)
+    LIME    recall  91.3%  over 369 test instances  (58s)
+dvd / decision tree: test acc 0.670, gold features per instance mean 1.2, max 4
+    random  recall  22.2%  over 358 test instances  (0s)
+    greedy  recall  57.3%  over 358 test instances  (2s)
+    LIME    recall  87.2%  over 358 test instances  (57s)
+
+| dataset | classifier | explainer | my recall (%) |
+|---|---|---|---|
+| books | sparse LR | random | 21.3 |
+| books | sparse LR | greedy | 87.4 |
+| books | sparse LR | LIME | 93.9 |
+| books | decision tree | random | 21.3 |
+| books | decision tree | greedy | 54.2 |
+| books | decision tree | LIME | 88.4 |
+| dvd | sparse LR | random | 24.2 |
+| dvd | sparse LR | greedy | 74.0 |
+| dvd | sparse LR | LIME | 91.3 |
+| dvd | decision tree | random | 22.2 |
+| dvd | decision tree | greedy | 57.3 |
+| dvd | decision tree | LIME | 87.2 |
