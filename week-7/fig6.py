@@ -67,14 +67,14 @@ def perturbed(x, Z):
     return sparse.csr_matrix(Z, dtype=float) @ P
 
 
-def explain_lime(clf, x, n, rng):
+def explain_lime(clf, x, n, rng, sigma=0.25, with_r2=False):
     d = len(x.indices)
     if d <= K:
-        return set(x.indices)
+        return (set(x.indices), 1.0) if with_r2 else set(x.indices)
     Z = sample_around(d, n, rng)
     y = clf.predict_proba(perturbed(x, Z))[:, 1]
-    sel, *_ = k_lasso(Z, y, kernel_weights(Z, sigma=0.25), K)
-    return set(x.indices[sel])
+    sel, _, _, r2 = k_lasso(Z, y, kernel_weights(Z, sigma=sigma), K)
+    return (set(x.indices[sel]), r2) if with_r2 else set(x.indices[sel])
 
 
 def explain_greedy(clf, x, rng):

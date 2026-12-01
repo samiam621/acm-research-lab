@@ -1,0 +1,7 @@
+books / tree: 100 test reviews, 1 seed(s), K=10
+
+| sigma | N | recall (%) | seed Jaccard | fidelity R2 | time (s) |
+|---|---|---|---|---|---|
+| 0.1 | 2000 | 84.0 | n/a (1 seed) | 0.53 | 4 |
+| 0.25 | 2000 | 86.8 | n/a (1 seed) | 0.52 | 4 |
+| 0.5 | 2000 | 87.3 | n/a (1 seed) | 0.52 | 2 |
